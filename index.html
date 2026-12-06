@@ -659,7 +659,7 @@ section {
 /* Education */
 .edu-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -993,7 +993,7 @@ footer p {
     <span class="line2">that make it to</span><br>
     <span class="highlight">production</span><span class="cursor"></span>
   </h1>
-  <p class="hero-desc">ML pipelines, NLP systems, and the data engineering underneath. From messy raw data to deployed predictions that teams actually depend on.</p>
+  <p class="hero-desc">Data pipelines, anomaly detection, NLP document classification and the dashboards on top. Built with SQL, Python, Snowflake and Databricks across banking, retail and pharmaceutical manufacturing.</p>
   <div class="hero-cta">
     <a href="#projects" class="btn btn-primary">View Projects</a>
     <a href="#contact" class="btn btn-outline">Get In Touch</a>
@@ -1004,12 +1004,12 @@ footer p {
       <div class="stat-label">Years Experience</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number">6</div>
-      <div class="stat-label">ML Models Shipped</div>
+      <div class="stat-number">3</div>
+      <div class="stat-label">Industries</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number">3</div>
-      <div class="stat-label">AI Projects Live</div>
+      <div class="stat-number">40%</div>
+      <div class="stat-label">Faster Reporting</div>
     </div>
   </div>
 </section>
@@ -1020,18 +1020,21 @@ footer p {
     <h2 class="section-title">Who I am</h2>
     <div class="about-grid">
       <div class="about-text">
-        <p>4+ years in data and AI. I build ML models, NLP systems, and the data pipelines that keep them running in production.</p>
-        <p>My focus is applied AI, from anomaly detection and predictive modeling to generative systems with LLMs, where shipping something reliable matters more than chasing benchmarks.</p>
-        <p>I work across the full lifecycle, from messy raw data to deployed models that teams actually depend on. Strong engineering, clean data, thoughtful evaluation, and models that work when it matters.</p>
+        <p>AI Data Specialist with 4+ years of experience applying machine learning and analytics to production data systems across banking, retail and pharmaceutical manufacturing.</p>
+        <p>My main work is with SQL, Python, Snowflake and Databricks, building the pipelines, models and dashboards that sit between raw data and a business decision.</p>
+        <p>Recently I built anomaly detection for transaction data and OpenAI-based classification of financial documents. Before that, I developed demand forecasting models and operations reporting. Core strengths are writing complex SQL, designing clean data pipelines and building Power BI and Tableau dashboards.</p>
       </div>
       <div class="tech-stack">
         <div class="tech-category">
           <h4>Languages</h4>
           <div class="tech-pills">
             <span class="pill">Python</span>
+            <span class="pill">Pandas</span>
+            <span class="pill">NumPy</span>
             <span class="pill">SQL</span>
             <span class="pill">PySpark</span>
             <span class="pill">DAX</span>
+            <span class="pill">Shell</span>
           </div>
         </div>
         <div class="tech-category">
@@ -1039,28 +1042,54 @@ footer p {
           <div class="tech-pills">
             <span class="pill">Scikit-learn</span>
             <span class="pill">XGBoost</span>
-            <span class="pill">MLflow</span>
-            <span class="pill">OpenAI</span>
+            <span class="pill">Isolation Forest</span>
+            <span class="pill">Anomaly Detection</span>
+            <span class="pill">Forecasting</span>
             <span class="pill">NLP</span>
+            <span class="pill">OpenAI APIs</span>
+            <span class="pill">MLflow</span>
           </div>
         </div>
         <div class="tech-category">
-          <h4>Data Platforms</h4>
+          <h4>Data Engineering</h4>
+          <div class="tech-pills">
+            <span class="pill">ETL/ELT</span>
+            <span class="pill">AWS Glue</span>
+            <span class="pill">Azure Data Factory</span>
+            <span class="pill">SSIS</span>
+            <span class="pill">Batch Processing</span>
+            <span class="pill">Data Validation</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4>Databases</h4>
           <div class="tech-pills">
             <span class="pill">Snowflake</span>
             <span class="pill">Databricks</span>
             <span class="pill">PostgreSQL</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">SQL Server</span>
             <span class="pill">Azure Synapse</span>
+            <span class="pill">Redshift</span>
           </div>
         </div>
         <div class="tech-category">
-          <h4>Cloud / Tools</h4>
+          <h4>BI / Reporting</h4>
+          <div class="tech-pills">
+            <span class="pill">Power BI</span>
+            <span class="pill">Tableau</span>
+            <span class="pill">SSRS</span>
+            <span class="pill">Excel</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <h4>Cloud / Governance</h4>
           <div class="tech-pills">
             <span class="pill">AWS</span>
             <span class="pill">Azure</span>
-            <span class="pill">Power BI</span>
-            <span class="pill">Tableau</span>
-            <span class="pill">Git</span>
+            <span class="pill">Data Dictionaries</span>
+            <span class="pill">Data Lineage</span>
+            <span class="pill">Data Quality</span>
           </div>
         </div>
       </div>
@@ -1077,52 +1106,42 @@ footer p {
       <div class="timeline-item">
         <div class="timeline-header">
           <span class="timeline-role">AI Data Specialist</span>
-          <span class="timeline-date">Jan 2025 &mdash; Present</span>
+          <span class="timeline-date">Jan 2025 to Present</span>
         </div>
         <div class="timeline-company">Citibank</div>
         <ul class="timeline-bullets">
-          <li>Building ML anomaly detection (Isolation Forest, z-score) on financial transaction pipelines in Python, Snowflake, and Databricks</li>
-          <li>Integrating OpenAI NLP for automated document classification and entity extraction, replacing a 2+ day manual review process</li>
-          <li>Developing Scikit-learn feature engineering modules and preprocessing pipelines feeding production ML model training</li>
+          <li>Built and maintained data pipelines in Python, SQL, Snowflake and Databricks that processed millions of financial transactions every day</li>
+          <li>Added an anomaly detection layer using Isolation Forest and z-score models, so irregular transaction patterns were flagged before they reached downstream systems</li>
+          <li>Integrated OpenAI API workflows to classify text and extract entities from unstructured financial documents, replacing a manual review that took more than 2 days per batch</li>
+          <li>Built Power BI dashboards tracking financial KPIs and ML model performance metrics across 5 business units</li>
         </ul>
       </div>
 
       <div class="timeline-item">
         <div class="timeline-header">
           <span class="timeline-role">Data Analyst</span>
-          <span class="timeline-date">Mar 2024 &mdash; Dec 2024</span>
+          <span class="timeline-date">Mar 2024 to Dec 2024</span>
         </div>
         <div class="timeline-company">Chewy</div>
         <ul class="timeline-bullets">
-          <li>Built XGBoost demand forecasting models on 2+ years of order data, 30+ features, validated on holdout sets, tracked drift in MLflow</li>
-          <li>Designed Snowflake data models unifying ERP, orders, and inventory into one governed analytics layer across 6 business units</li>
-          <li>Built Power BI and Tableau dashboards tracking 15+ KPIs used daily by senior leadership across 4 operations teams</li>
-        </ul>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-header">
-          <span class="timeline-role">Data Analyst</span>
-          <span class="timeline-date">Jan 2023 &mdash; Dec 2023</span>
-        </div>
-        <div class="timeline-company">University of Memphis</div>
-        <ul class="timeline-bullets">
-          <li>Built 8 recurring Tableau dashboards on 50,000+ student records covering enrollment, retention, and program completion</li>
-          <li>Created interactive drill-down dashboards with calculated fields and dynamic filters used by deans for resource planning</li>
-          <li>Developed automated Power BI reports with scheduled refreshes for 15+ datasets, reducing data inconsistencies by 33%</li>
+          <li>Built demand forecasting models with XGBoost and time-series techniques on 2+ years of order history, with feature selection across 30+ variables and drift tracking in MLflow</li>
+          <li>Turned the forecasts into recommendations for the operations teams, which helped reduce overstock events by 18%</li>
+          <li>Designed governed Snowflake data models bringing ERP, order management and inventory sources into one analytics layer for 6 business units</li>
+          <li>Built Power BI and Tableau dashboards tracking 15+ retail KPIs, used daily by senior leadership across 4 operations teams, and cut report generation time by 40%</li>
         </ul>
       </div>
 
       <div class="timeline-item">
         <div class="timeline-header">
           <span class="timeline-role">Junior Data Analyst</span>
-          <span class="timeline-date">Aug 2021 &mdash; Nov 2022</span>
+          <span class="timeline-date">Aug 2021 to Nov 2022</span>
         </div>
         <div class="timeline-company">Dr. Reddy's Laboratories</div>
         <ul class="timeline-bullets">
-          <li>Wrote SQL and Python workflows across 8 facilities covering production, inventory, and supplier performance reporting</li>
-          <li>Built Tableau dashboards for supply chain teams, cutting reporting turnaround from 3 days to same day</li>
-          <li>Performed data reconciliation across 6 systems, maintaining 100% regulatory compliance alignment</li>
+          <li>Queried and analyzed production throughput, inventory levels, shipment timelines and supplier performance across 8 facilities using SQL and Python</li>
+          <li>Wrote Python scripts to automate data validation, transformation and batch loads, which made recurring monthly reporting cycles 27% faster</li>
+          <li>Built Tableau dashboards for supply chain and procurement teams, reducing reporting turnaround from 3 days to same day</li>
+          <li>Reconciled production, inventory and shipment data across 6 systems to support FDA and local regulatory reporting</li>
         </ul>
       </div>
 
@@ -1190,7 +1209,12 @@ footer p {
       <div class="edu-card">
         <div class="edu-degree">Master of Science in Computer Science</div>
         <div class="edu-school">University of Memphis, Memphis, TN</div>
-        <div class="edu-date">Jan 2023 &mdash; Dec 2024</div>
+        <div class="edu-date">Jan 2023 to Dec 2024</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-degree">Bachelor of Science in Computer Science</div>
+        <div class="edu-school">JNTUH, Hyderabad, India</div>
+        <div class="edu-date">Aug 2018 to July 2022</div>
       </div>
       <div class="edu-card">
         <div class="edu-degree">AWS Certified Cloud Practitioner</div>
@@ -1207,7 +1231,7 @@ footer p {
     <h2 class="section-title">If you made it this far,<br>let's talk.</h2>
 
     <a href="mailto:udaynetha.un@gmail.com" class="contact-email">udaynetha.un@gmail.com</a>
-    <div class="contact-phone"><a href="tel:+19017507950">+1 (901) 750-7950</a></div>
+    <div class="contact-phone"><a href="tel:+14704740427">+1 (470) 474-0427</a></div>
 
     <form class="contact-form" action="https://formsubmit.co/udaynetha.un@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="Portfolio Contact Form Submission">
@@ -1239,7 +1263,7 @@ footer p {
       <a href="https://www.linkedin.com/in/nethauday/" target="_blank">LinkedIn</a>
       <a href="https://github.com/udaybachi" target="_blank">GitHub</a>
       <a href="mailto:udaynetha.un@gmail.com">Email</a>
-      <a href="tel:+19017507950">Call</a>
+      <a href="tel:+14704740427">Call</a>
     </div>
   </div>
 </section>
